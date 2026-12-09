@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Spark / data outputs
+data/processed/
+*.parquet
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Tests / tooling
+.pytest_cache/
+*.egg-info/

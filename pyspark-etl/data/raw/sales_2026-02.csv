@@ -1,0 +1,11 @@
+order_id,customer_id,order_date,product,category,quantity,unit_price
+16,102,2026-02-03,Monitor,electronics,1,199.00
+17,103,2026-02-05,Office Chair,furniture,2,89.90
+18,108,2026-02-07,Notebook,stationery,4,12.50
+19,101,2026-02-10,Webcam,electronics,1,59.90
+20,104,2026-02-12,Mouse,electronics,3,25.00
+21,106,2026-02-15,Desk Lamp,furniture,1,34.90
+22,107,2026-02-18,Keyboard,electronics,2,49.90
+23,105,2026-02-20,Pen Set,stationery,6,4.99
+24,102,2026-02-24,Monitor,electronics,1,199.00
+25,108,2026-02-27,Bookshelf,furniture,1,149.00
