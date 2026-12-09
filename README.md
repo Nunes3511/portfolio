@@ -1,13 +1,23 @@
 # portfolio
 
-Python and SQL scripts from my day-to-day data work — KPI queries, automation and messaging routines.
+Data engineering & backend portfolio — Gabriel Larios Nunes.
 
-## What's here
+## Projects
 
-- `Consultas_SQL.py` — SQL Server queries (pyodbc + pandas) behind store KPI panels: sales, CDC and services goals by store/region, with status flags (`Reconheça` / `Analise` / `Incentive`).
-- `mensagem_fila_whatsapp.py` — daily WhatsApp alert routine for store teams: customers waiting in queue, per-seller and per-manager summaries (MongoDB sources).
-- `utils.py` — shared helpers: store hours, message formatting, MongoDB connections, input sanitizing.
+### pyspark-etl
+PySpark ETL pipeline: raw sales CSVs → cleaned, aggregated Parquet, partitioned by month. Data-quality report and unit tests.
+→ `pyspark-etl/`
 
-## Note
+### sql-analytics
+Analytical SQL on a small sales dataset (SQLite): monthly revenue with MoM growth, top customers, category mix, repeat-purchase analysis. Runs with zero dependencies.
+→ `sql-analytics/`
 
-These scripts were written against internal systems (SQL Server, MongoDB, Delinea secrets vault) and are not runnable standalone — they're here as a record of real work. For a runnable example, see [pyspark-etl-pipeline](https://github.com/Nunes3511/pyspark-etl-pipeline).
+### java-api
+Spring Boot 3 REST API for orders: layered architecture (controller → service → repository), validation, 404 handling, revenue summary, unit tests.
+→ `java-api/`
+
+## About me
+
+Software Engineer II at Casas Bahia Tecnologia (backoffice), previously Data Analyst I. Python, PySpark, SQL, Java, Databricks, Azure, Airflow, Kafka.
+
+LinkedIn: https://www.linkedin.com/in/gabriel-larios-31a939184
